@@ -1,8 +1,6 @@
 Welcome to the demo-open-mobile-network-project wiki!
 
-[adf](https://github.com/tuanla1710/demo-open-mobile-network-project/wiki/How-to-build-the-OAI-UE%2C-OAI-eNB%2C-OAI-EPC%2C-and-5G-Empower-in-project/_edit#2-setup-oai-ebb)
-
-``
+** Table of Contents
 
 See-1: 
 

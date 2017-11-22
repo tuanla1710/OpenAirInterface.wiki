@@ -3,9 +3,9 @@ Welcome to the demo-open-mobile-network-project wiki!
 ** Table of Contents
 # Introduction
 
-# OAI-UE: 
-# OAI-eNB 
-# OAI-EPC
-## OAI-HSS
-## OAI-MME
-## OAI-SPGW
+# II. OAI-UE: 
+# III. OAI-eNB 
+# IV. OAI-EPC
+### 1. OAI-HSS
+### 2. OAI-MME
+### 3. OAI-SPGW

@@ -19,24 +19,22 @@ Welcome to the demo-open-mobile-network-project wiki!
 - Chapter 2. System setup
    - I. System design 
 
-
+   - II. OAI-UE
+   - III. OAI-eNB 
+   - IV. OAI-EPC
+   - 1. OAI-HSS
+   - 2. OAI-MME
+   - 3. OAI-SPGW
+   - 4. COST-UE
+   - V. 5G-Empower
+- Chapter 3. Embeded Learning Algorithm
+   1. Introduction to the algorithm
+   2. Communication analysis
+   3. UE measurement
+   4. User Association 
+   5. Resource Block Allocation
 ***
-- I. System design 
-## II. OAI-UE
-## III. OAI-eNB 
-## IV. OAI-EPC
-### 1. OAI-HSS
-### 2. OAI-MME
-### 3. OAI-SPGW
-### 4. COST-UE
-## V. 5G-Empower
-# Chapter 3. Embeded Learning Algorithm
-## 1. Introduction to the algorithm
-## 2. Communication analysis
-## 3. UE measurement
-## 4. User Association 
-## 5. Resource Block Allocation
-*************************
+
 
 # Chapter 1. Introduction
 # Chapter 2. System setup

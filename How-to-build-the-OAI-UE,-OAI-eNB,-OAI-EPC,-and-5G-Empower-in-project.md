@@ -112,8 +112,9 @@ From HSS database: http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=
 --acc=0100  `
 
 Step 8: Programming SIM card
-`./pySim-prog.py 
---pcsc-device=0 
+> `./pySim-prog.py `
+
+> `--pcsc-device=0 
 --type="sysmoUSIM-SJS1" 
 --mcc=208 
 --mnc=93 

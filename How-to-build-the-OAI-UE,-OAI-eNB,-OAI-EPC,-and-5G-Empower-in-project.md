@@ -111,6 +111,20 @@ From HSS database: http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=
 --pin-adm=37974416 
 --acc=0100  `
 
+Step 8: Programming SIM card
+`./pySim-prog.py 
+--pcsc-device=0 
+--type="sysmoUSIM-SJS1" 
+--mcc=208 
+--mnc=93 
+--imsi=208930100001108 --opc=c42449363bbad02b66d16bc975d77cc1 
+--ki=8baf473f2f8fd09487cccbd7097c6862 
+--iccid=8988211000000212889 
+--pin-adm=37974416 
+--acc=0100 
+--n oai.ipv4`
+
+
 ## V. 5G-Empower
 # Chapter 3. Embedded Learning Algorithm
 ## 1. Introduction to the algorithm

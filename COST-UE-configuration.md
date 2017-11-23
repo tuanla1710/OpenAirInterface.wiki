@@ -45,22 +45,23 @@ Step 6: Next clone the Python to program the card to a directory of your choice
 
 Step 7: Getting data from USIM card provider and HSS system
 
-From USIM provider: https://docs.google.com/spreadsheets/d/1ZM_5uvIsPrGpzv4ktngqEklSaEsxMzZLib978HZc4lc/edit?ts=5a0e32e4#gid=368450097
+- From USIM provider:
 
-From HSS database: http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326
+> https://docs.google.com/spreadsheets/d/1ZM_5uvIsPrGpzv4ktngqEklSaEsxMzZLib978HZc4lc/edit?ts=5a0e32e4#gid=368450097
 
-- UE informatin from HSS:
-> `    
---mcc=208 
+> `--iccid=8988211000000212889 
+--pin-adm=37974416 
+--acc=0100  `
+
+- From HSS database: 
+
+> http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326
+
+> `--mcc=208 
 --mnc=93 
 --imsi=208930100001108 
 --opc=c42449363bbad02b66d16bc975d77cc1 
 --ki=8baf473f2f8fd09487cccbd7097c6862 `
-
-- UE information from USIM card provider: 
-> `--iccid=8988211000000212889 
---pin-adm=37974416 
---acc=0100  `
 
 Step 8: Programming SIM card
 > `./pySim-prog.py `

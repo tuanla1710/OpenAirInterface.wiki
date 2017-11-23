@@ -1,8 +1,12 @@
 - Written by Dr. Le Anh Tuan (latuan@khu.ac.kr)
 
-In this session, we are going to install Empower-OpenAirInterface, Install 5G-Empower, and Set up the VBS 
+In this session, we are going to install: 
 
-#### 1. Install Empower-OpenAirInterface 
+1. 5G-Empower
+2. Empower-OpenAirInterface
+3. VBS 
+
+#### Install Empower-OpenAirInterface 
 - Location: eNB machine 
 - Steps to set up the empower-openairinterface: https://github.com/5g-empower/empower-openairinterface
 

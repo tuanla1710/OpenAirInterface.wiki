@@ -69,6 +69,10 @@ Welcome to the demo-open-mobile-network-project wiki!
 
 `sudo apt-get install pcsc-tools`
 
+- Step 3: Check SIM card reader and insert the USB card reader (with a new SIM card installed, checking the SIM card is in the correct orientation).
+`pcsc_scan`
+
+
 
 ## V. 5G-Empower
 # Chapter 3. Embeded Learning Algorithm

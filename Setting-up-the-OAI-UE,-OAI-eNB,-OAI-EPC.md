@@ -12,6 +12,7 @@
 
 
 #### Setting up the UE
+- Location: UE ubuntu machine 
 - Steps to set up the UE: 
 > https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectOAIENBWithOAIUEWithS1Interface#43-run-ue-on-1st-ubuntu-machine
 

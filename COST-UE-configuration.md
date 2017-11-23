@@ -1,16 +1,10 @@
 * This session is written by Dr. Le Anh Tuan (email: latuan@khu.ac.kr)
 
-#### Website to buy SIM card 
-
-- SysmoUSIM-SJS1 SIM + USIM Card (10-pack):
-
-> http://shop.sysmocom.de/products/sysmousim-sjs1
-
-- Card reader: 
-
-> http://shop.sysmocom.de/t/sim-card-related/card-readers
-
 #### Sim card configuration
+- Location: SIM card, EPC machine 
+- Setting up the USIM card
+> https://philclaridge.com/how-to-program-a-sysmocom-sjs1-sim-for-use-with-oai/
+
 Step 1: Read below guidances before go to step 2 
 
 > https://philclaridge.com/how-to-program-a-sysmocom-sjs1-sim-for-use-with-oai/

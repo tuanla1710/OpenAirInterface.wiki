@@ -1,4 +1,4 @@
-* Written by Dr. Le Anh Tuan
+* Written by Dr. Le Anh Tuan (email: latuan@khu.ac.kr, vn.tuanla.2020@gmail.com)
 ####  Setting up the EPC 
 - Location: EPC ubuntu machine 
 - Steps to set up EPC: 

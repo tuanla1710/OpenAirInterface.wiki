@@ -1,4 +1,4 @@
-- Written by Dr. Le Anh Tuan (latuan@khu.ac.kr)
+- Written by Dr. Le Anh Tuan (vn.tuanla.2020@gmail.com or latuan@khu.ac.kr)
 
 In this session, we are going to install: 
 

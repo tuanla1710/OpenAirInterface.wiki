@@ -91,9 +91,9 @@ Step 6: Next clone the Python to program the card to a directory of your choice
 
 Step 7: Getting data from USIM card provider and HSS system
 
-> From USIM provider: https://docs.google.com/spreadsheets/d/1ZM_5uvIsPrGpzv4ktngqEklSaEsxMzZLib978HZc4lc/edit?ts=5a0e32e4#gid=368450097
+From USIM provider: https://docs.google.com/spreadsheets/d/1ZM_5uvIsPrGpzv4ktngqEklSaEsxMzZLib978HZc4lc/edit?ts=5a0e32e4#gid=368450097
 
-> From HSS database: http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326
+From HSS database: http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326
 
 
 

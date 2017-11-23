@@ -61,17 +61,16 @@ Welcome to the demo-open-mobile-network-project wiki!
 
 > https://philclaridge.com/how-to-program-a-sysmocom-sjs1-sim-for-use-with-oai/
 
-- Step 2: Install Pysim software in Ubuntu machine
+- Step 2: Install PySim software on Ubuntu machine
 
   - Install standard tooling:
 
-`sudo apt-get install pcscd libccid`
-
-`sudo apt-get install pcsc-tools`
+> `sudo apt-get install pcscd libccid`
+> `sudo apt-get install pcsc-tools`
 
 - Step 3: Check SIM card reader and insert the USB card reader (with a new SIM card installed, checking the SIM card is in the correct orientation).
 
-`pcsc_scan`
+> `pcsc_scan`
 
 - Step 4: Download SIM card programmer code and dependencies
 sudo apt-get install ca-certificates

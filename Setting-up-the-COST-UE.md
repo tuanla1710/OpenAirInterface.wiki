@@ -1,6 +1,7 @@
 * This session is written by Dr. Le Anh Tuan (email: latuan@khu.ac.kr)
 
-#### Sim card configuration
+#### Setting up the Sim card
+
 - Location: SIM card, EPC ubuntu machine 
 - From USIM provider:
 
@@ -14,6 +15,20 @@
 
 > Link 1: https://philclaridge.com/how-to-program-a-sysmocom-sjs1-sim-for-use-with-oai/
 
-> Link 2: https://colab.research.google.com/notebook?hl=ko#fileId=1KRkvEc52ul75ewyjnh652ApBjR1QVQNQ&scrollTo=Qbl1HHG-sZBh
+> Link 2: https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/home
 
+> Link 3: https://colab.research.google.com/notebook?hl=ko#fileId=1KRkvEc52ul75ewyjnh652ApBjR1QVQNQ&scrollTo=Qbl1HHG-sZBh
+
+> Link 4: https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/SimCardConfig
+
+#### Setting up the Galaxy S5
+
+> Link 1: https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/SimCardConfig
+
+> Link 2: > Link 3: https://colab.research.google.com/notebook?hl=ko#fileId=1KRkvEc52ul75ewyjnh652ApBjR1QVQNQ&scrollTo=Qbl1HHG-sZBh
+
+- Note: 
+    - Step 1: Setting up and selecting an Access Point Names for OAI on the GS-5
+    - Step 2: Band 7 selection on the GS-5
+    - Step 3: Turn off WiFi and Bluetooth, turn on data connection
 

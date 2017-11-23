@@ -1,5 +1,7 @@
 Welcome to the demo-open-mobile-network-project wiki!
-${\colour{red}a}$
+
+$\color{red}{\text{Note: Checking IP address and interface name at eNB, and Ip addressed of the MME}}$
+
 * Founding member: Intelligent Networking Lab, (*)
 * Supported by Prof. Choong Seon Hong
 * Addressed by Dr. Le Anh Tuan

@@ -5,7 +5,6 @@
 - From USIM provider:
 
 > Link 1: https://docs.google.com/spreadsheets/d/1ZM_5uvIsPrGpzv4ktngqEklSaEsxMzZLib978HZc4lc/edit?ts=5a0e32e4#gid=368450097
-> Link 2: https://colab.research.google.com/notebook?hl=ko#fileId=1KRkvEc52ul75ewyjnh652ApBjR1QVQNQ&scrollTo=Qbl1HHG-sZBh
 
 - From HSS database: (Is only see on the EPC Computer)
 
@@ -14,4 +13,6 @@
 - Setting up the USIM card
 
 > Link 1: https://philclaridge.com/how-to-program-a-sysmocom-sjs1-sim-for-use-with-oai/
+> Link 2: https://colab.research.google.com/notebook?hl=ko#fileId=1KRkvEc52ul75ewyjnh652ApBjR1QVQNQ&scrollTo=Qbl1HHG-sZBh
+
 

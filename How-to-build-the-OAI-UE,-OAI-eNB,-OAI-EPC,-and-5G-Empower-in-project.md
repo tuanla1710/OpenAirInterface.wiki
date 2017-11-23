@@ -57,22 +57,22 @@ Welcome to the demo-open-mobile-network-project wiki!
 > http://shop.sysmocom.de/t/sim-card-related/card-readers
 
 #### Sim card configuration
-- Step 1: Read below guidances before go to step 2 
+Step 1: Read below guidances before go to step 2 
 
 > https://philclaridge.com/how-to-program-a-sysmocom-sjs1-sim-for-use-with-oai/
 
-- Step 2: Install PySim software on Ubuntu machine
+Step 2: Install PySim software on Ubuntu machine
 
   - Install standard tooling:
 
 > `sudo apt-get install pcscd libccid`
 > `sudo apt-get install pcsc-tools`
 
-- Step 3: Check SIM card reader and insert the USB card reader (with a new SIM card installed, checking the SIM card is in the correct orientation).
+Step 3: Check SIM card reader and insert the USB card reader (with a new SIM card installed, checking the SIM card is in the correct orientation).
 
 > `pcsc_scan`
 
-- Step 4: Download SIM card programmer code and dependencies
+Step 4: Download SIM card programmer code and dependencies
 sudo apt-get install ca-certificates
 
 > `sudo apt-get install python-pip`
@@ -80,6 +80,22 @@ sudo apt-get install ca-certificates
 > `sudo apt-get install python-dev`
 > `sudo apt-get install libpcsclite-dev` 
 > `sudo apt-get install git`
+
+Step 5: Now get the PysCard python library to access SIM cards
+
+> `sudo pip install PysCard`
+
+Step 6: Next clone the Python to program the card to a directory of your choice
+
+> `git clone http://git.osmocom.org/pysim/`
+
+Step 7: Getting data from USIM card provider and HSS system
+
+> From USIM provider: https://docs.google.com/spreadsheets/d/1ZM_5uvIsPrGpzv4ktngqEklSaEsxMzZLib978HZc4lc/edit?ts=5a0e32e4#gid=368450097
+
+> From HSS database: http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326
+
+
 
 
 ## V. 5G-Empower

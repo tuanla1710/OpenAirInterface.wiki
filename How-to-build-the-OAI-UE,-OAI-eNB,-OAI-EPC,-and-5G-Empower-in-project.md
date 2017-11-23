@@ -15,6 +15,7 @@ Welcome to the demo-open-mobile-network-project wiki!
 
 
 
+
 # Information from USIM Card provider depending on each SIM:
 
 --iccid=8988211000000212889 
@@ -103,8 +104,7 @@ From USIM provider: https://docs.google.com/spreadsheets/d/1ZM_5uvIsPrGpzv4ktngq
 
 From HSS database: http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326
 
-`# Information from HSS for each UE: 
-
+> `# Information from HSS for each UE: 
 --mcc=208 
 --mnc=93 
 --imsi=208930100001108 

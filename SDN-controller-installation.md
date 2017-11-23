@@ -12,6 +12,6 @@ In this session, we are going to install:
 
 #### Setting up the Empower Controller
 - Location: EPC computer 
-- Steps to setup the Empower Controller: https://github.com/5g-empower/5g-empower.github.io/wiki/Setting-up-the-EmPOWER-Controller
+- Steps to set up the Empower Controller: https://github.com/5g-empower/5g-empower.github.io/wiki/Setting-up-the-EmPOWER-Controller
 
 

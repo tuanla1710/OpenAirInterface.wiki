@@ -76,11 +76,11 @@ Welcome to the demo-open-mobile-network-project wiki!
 - Step 4: Download SIM card programmer code and dependencies
 sudo apt-get install ca-certificates
 
-`sudo apt-get install python-pip`
-`sudo apt-get install swig`
-`sudo apt-get install python-dev`
-`sudo apt-get install libpcsclite-dev` 
-`sudo apt-get install git`
+> `sudo apt-get install python-pip`
+> `sudo apt-get install swig`
+> `sudo apt-get install python-dev`
+> `sudo apt-get install libpcsclite-dev` 
+> `sudo apt-get install git`
 
 
 ## V. 5G-Empower

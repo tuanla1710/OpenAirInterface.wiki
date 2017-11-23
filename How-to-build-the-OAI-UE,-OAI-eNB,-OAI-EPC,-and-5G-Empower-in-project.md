@@ -16,12 +16,6 @@ Welcome to the demo-open-mobile-network-project wiki!
 
 
 
-# Information from USIM Card provider depending on each SIM:
-
---iccid=8988211000000212889 
---pin-adm=37974416 
---acc=0100`
-
 ***
 ** Table of Contents
 - Chapter 1. Introduction

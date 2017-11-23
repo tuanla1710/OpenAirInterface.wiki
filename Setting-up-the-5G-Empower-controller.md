@@ -9,17 +9,20 @@ In this session, we are going to install:
 #### Setting up the Empower Controller
 - Location: EPC computer 
 - Steps to set up the Empower Controller: 
-> https://github.com/5g-empower/5g-empower.github.io/wiki/Setting-up-the-EmPOWER-Controller
+
+> Link 1: https://github.com/5g-empower/5g-empower.github.io/wiki/Setting-up-the-EmPOWER-Controller
 
 #### Setting up the eNB with Empower-OpenAirInterface 
 - Location: eNB machine 
 - Steps to set up the empower-openairinterface:
-> https://github.com/5g-empower/empower-openairinterface
+
+> Link 1: https://github.com/5g-empower/empower-openairinterface
 
 #### Setting up the VBS
 - Location: eNB computer 
 - Steps to set up the VBS
-> https://github.com/5g-empower/5g-empower.github.io/wiki/Setting-up-the-VBS
+
+> Link 1: https://github.com/5g-empower/5g-empower.github.io/wiki/Setting-up-the-VBS
 
 
 

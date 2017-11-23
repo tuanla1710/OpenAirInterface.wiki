@@ -21,7 +21,7 @@
     - Using `/cmake_targets/build_oai -I -w USRP` with the auto build to install UHD driver 
     - Using USB3.0 cable and USB3.0 port to connect USRP-B210 and PC
 
-####. Setting up the UE
+#### Setting up the UE
 - Location: UE ubuntu machine 
 - Steps to set up the UE: 
 

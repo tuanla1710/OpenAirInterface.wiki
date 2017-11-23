@@ -34,7 +34,6 @@ Welcome to the demo-open-mobile-network-project wiki!
    4. User association 
    5. Resource block allocation
 ***
-fsfd
 
 # Chapter 1. Introduction
 # Chapter 2. System setup
@@ -46,6 +45,17 @@ fsfd
 ### 2. OAI-MME
 ### 3. OAI-SPGW
 ### 4. COST-UE
+
+#### a. Website to buy SIM card 
+
+- SysmoUSIM-SJS1 SIM + USIM Card (10-pack):
+
+> http://shop.sysmocom.de/products/sysmousim-sjs1
+
+- Card reader: 
+
+> http://shop.sysmocom.de/t/sim-card-related/card-readers
+
 ## V. 5G-Empower
 # Chapter 3. Embeded Learning Algorithm
 ## 1. Introduction to the algorithm

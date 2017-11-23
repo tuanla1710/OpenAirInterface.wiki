@@ -56,6 +56,15 @@ Welcome to the demo-open-mobile-network-project wiki!
 
 > http://shop.sysmocom.de/t/sim-card-related/card-readers
 
+#### Sim card configuration
+- Step 1: Read below guidances before go to step 2 
+
+> https://philclaridge.com/how-to-program-a-sysmocom-sjs1-sim-for-use-with-oai/
+
+- Step 2: Install Pysim software in Ubuntu machine
+
+  - Install standard tooling:
+
 ## V. 5G-Empower
 # Chapter 3. Embeded Learning Algorithm
 ## 1. Introduction to the algorithm

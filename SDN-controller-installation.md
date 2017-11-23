@@ -1,6 +1,8 @@
 - Written by ...
 
-#### Install Empower-OpenAirInterface: 
+In this session, we are going to install Empower-OpenAirInterface, Install 5G-Empower, and Set up the VBS 
+
+#### 1. Install Empower-OpenAirInterface 
 
 This software will be installed on the eNB side
 

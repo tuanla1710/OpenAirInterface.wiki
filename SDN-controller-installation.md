@@ -1,4 +1,4 @@
-- Written by ...
+- Written by Dr. Le Anh Tuan (latuan@khu.ac.kr)
 
 In this session, we are going to install Empower-OpenAirInterface, Install 5G-Empower, and Set up the VBS 
 

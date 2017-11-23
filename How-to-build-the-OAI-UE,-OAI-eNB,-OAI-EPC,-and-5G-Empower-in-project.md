@@ -49,7 +49,7 @@ Welcome to the demo-open-mobile-network-project wiki!
 ### 3. OAI-SPGW
 ### 4. COST-UE
 
-#### a. Website to buy SIM card 
+#### Website to buy SIM card 
 
 - SysmoUSIM-SJS1 SIM + USIM Card (10-pack):
 
@@ -129,7 +129,20 @@ Step 9: Insert SIM card into smartphone
 
 Step 10: Configure IMEI of the smartphone to HSS database as below link: 
 > http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326
-[adf](http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326)
+
+#### Smartphone configuration (Galaxy S5)
+
+
+- You have to create a new APN profile in your smartphone according the one that you will assign to the UE in the HSS database. So you have to go Settings->Mobile network settings->Access Point Names-> Add a new apn.
+
+- Give a name to this apn profile (e.g. eur). At the APN field write the name that exists on the HSS database (e.g. oai.ipv4). At the Bearer field check the option LTE.
+
+- Save the apn profile and then select it.
+
+- Go to the steps to select opeartion band (i.e., LTE band 7, or all. In my test, I choose only band 7): 
+
+- Restart smartphone to get signal from OAI system 
+
 
 ## V. 5G-Empower
 # Chapter 3. Embedded Learning Algorithm

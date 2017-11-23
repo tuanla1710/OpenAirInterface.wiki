@@ -16,9 +16,8 @@
 > https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectOAIENBWithOAIUEWithS1Interface#43-run-ue-on-1st-ubuntu-machine
 
 - Note: 
+    - Using `/cmake_targets/build_oai -I -w USRP` with the auto build to install UHD driver 
+    - Using USB3.0 cable and USB3.0 port to connect USRP-B210 and PC
 
-1. Remark 1: Using `/cmake_targets/build_oai -I -w USRP` with the auto build to install UHD driver 
-2. Remark 2: You have to use USB3.0 cable and USB3.0 port to connect USRP-B210 and PC
-3. Remark 3: Have 
 
 

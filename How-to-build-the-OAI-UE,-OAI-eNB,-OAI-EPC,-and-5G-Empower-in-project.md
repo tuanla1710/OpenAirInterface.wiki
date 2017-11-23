@@ -27,12 +27,12 @@ Welcome to the demo-open-mobile-network-project wiki!
       3. OAI-SPGW
       4. COST-UE
    5. 5G-Empower
-- Chapter 3. Embeded Learning Algorithm
+- Chapter 3. Embedded Learning Algorithm
    1. Introduction to the algorithm
    2. Communication analysis
    3. UE measurement
-   4. User Association 
-   5. Resource Block Allocation
+   4. User association 
+   5. Resource block allocation
 ***
 
 
@@ -54,5 +54,4 @@ Welcome to the demo-open-mobile-network-project wiki!
 ## 4. User Association 
 ## 5. Resource Block Allocation
 
-1. 
 

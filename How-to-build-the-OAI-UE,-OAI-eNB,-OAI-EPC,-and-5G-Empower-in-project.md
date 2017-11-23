@@ -65,9 +65,9 @@ Welcome to the demo-open-mobile-network-project wiki!
 
   - Install standard tooling:
 
-`sudo apt-get install pcscd libccid
+`sudo apt-get install pcscd libccid`
 
-sudo apt-get install pcsc-tools`
+`sudo apt-get install pcsc-tools`
 
 
 ## V. 5G-Empower

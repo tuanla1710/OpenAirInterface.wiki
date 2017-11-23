@@ -125,6 +125,11 @@ Step 8: Programming SIM card
 --acc=0100 
 --n oai.ipv4`
 
+Step 9: Insert SIM card into smartphone
+
+Step 10: Configure IMEI of the smartphone to HSS database as below link: 
+> http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326
+[adf](http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326)
 
 ## V. 5G-Empower
 # Chapter 3. Embedded Learning Algorithm

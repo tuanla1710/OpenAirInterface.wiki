@@ -2,9 +2,9 @@
 #### Setting up the EPC 
 - Location: EPC ubuntu machine 
 - Steps to set up EPC: 
-> https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew
-> https://gitlab.eurecom.fr/oai/openair-cn/blob/develop/DOCS/EPC_User_Guide.pdf
-> https://colab.research.google.com/notebook?hl=ko#fileId=1KRkvEc52ul75ewyjnh652ApBjR1QVQNQ&scrollTo=4JXgPaHNVX5G
+> Link 1: https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew
+> Link 2: https://gitlab.eurecom.fr/oai/openair-cn/blob/develop/DOCS/EPC_User_Guide.pdf
+> Link 3: https://colab.research.google.com/notebook?hl=ko#fileId=1KRkvEc52ul75ewyjnh652ApBjR1QVQNQ&scrollTo=4JXgPaHNVX5G
 #### Setting up the eNB 
 - Location: eNB ubuntu machine 
 - Steps to set up eNB: 

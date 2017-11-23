@@ -13,12 +13,12 @@ Welcome to the demo-open-mobile-network-project wiki!
 > - RB allocation implementation: Mr. Yan Kyaw Tun(*), Mr. Aunas Manzoor, Dr. Le Anh Tuan
 > - Communication implementation: Mr. Anupam Kumar Bairagi(*), Dr. Le Anh Tuan
 
+***
 ** Table of Contents
 - Chapter 1. Introduction
 - Chapter 2. System setup
-* 
+   - I. System design 
 
-***
 
 ***
 - I. System design 

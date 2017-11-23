@@ -13,7 +13,9 @@
 - Location: eNB ubuntu machine 
 - Steps to set up eNB: 
 
-> https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew#how-to-connect-oai-enb-usrp-b210-with-cots-ue
+> Link 1: https://gitlab.eurecom.fr/oai/openairinterface5g/wikis/HowToConnectCOTSUEwithOAIeNBNew#how-to-connect-oai-enb-usrp-b210-with-cots-ue
+
+> Link 2: https://colab.research.google.com/notebook?hl=ko#fileId=1KRkvEc52ul75ewyjnh652ApBjR1QVQNQ&scrollTo=Qbl1HHG-sZBh
 
 
 #### Setting up the UE

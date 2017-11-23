@@ -64,6 +64,8 @@ Welcome to the demo-open-mobile-network-project wiki!
 - Step 2: Install Pysim software in Ubuntu machine
 
   - Install standard tooling:
+'sudo apt-get install pcscd libccid
+sudo apt-get install pcsc-tools'
 
 ## V. 5G-Empower
 # Chapter 3. Embeded Learning Algorithm

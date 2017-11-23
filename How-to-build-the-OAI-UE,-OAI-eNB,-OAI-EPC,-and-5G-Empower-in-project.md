@@ -22,11 +22,11 @@ Welcome to the demo-open-mobile-network-project wiki!
    2. OAI-UE
    3. OAI-eNB 
    4. OAI-EPC
-      - 1. OAI-HSS
-      - 2. OAI-MME
-      - 3. OAI-SPGW
-      - 4. COST-UE
-   - V. 5G-Empower
+      1. OAI-HSS
+      2. OAI-MME
+      3. OAI-SPGW
+      4. COST-UE
+   5. 5G-Empower
 - Chapter 3. Embeded Learning Algorithm
    1. Introduction to the algorithm
    2. Communication analysis

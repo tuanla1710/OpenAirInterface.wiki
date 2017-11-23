@@ -13,6 +13,7 @@
 - Setting up the USIM card
 
 > Link 1: https://philclaridge.com/how-to-program-a-sysmocom-sjs1-sim-for-use-with-oai/
+
 > Link 2: https://colab.research.google.com/notebook?hl=ko#fileId=1KRkvEc52ul75ewyjnh652ApBjR1QVQNQ&scrollTo=Qbl1HHG-sZBh
 
 

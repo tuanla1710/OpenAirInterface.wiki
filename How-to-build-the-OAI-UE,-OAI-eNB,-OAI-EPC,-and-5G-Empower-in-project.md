@@ -17,11 +17,11 @@ Welcome to the demo-open-mobile-network-project wiki!
 ** Table of Contents
 - Chapter 1. Introduction
 - Chapter 2. System setup
-   - I. System design 
+   1. System design 
 
-   - II. OAI-UE
-   - III. OAI-eNB 
-   - IV. OAI-EPC
+   2. OAI-UE
+   3. OAI-eNB 
+   4. OAI-EPC
       - 1. OAI-HSS
       - 2. OAI-MME
       - 3. OAI-SPGW

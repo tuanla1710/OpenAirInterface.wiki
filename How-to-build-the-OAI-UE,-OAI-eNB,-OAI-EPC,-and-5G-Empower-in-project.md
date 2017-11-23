@@ -13,6 +13,20 @@ Welcome to the demo-open-mobile-network-project wiki!
 > - RB allocation implementation: Mr. Yan Kyaw Tun(*), Mr. Aunas Manzoor, Dr. Le Anh Tuan
 > - Communication implementation: Mr. Anupam Kumar Bairagi(*), Dr. Le Anh Tuan
 
+`# Information from HSS for each UE: 
+
+--mcc=208 
+--mnc=93 
+--imsi=208930100001108 
+--opc=c42449363bbad02b66d16bc975d77cc1 
+--ki=8baf473f2f8fd09487cccbd7097c6862 
+
+# Information from USIM Card provider depending on each SIM:
+
+--iccid=8988211000000212889 
+--pin-adm=37974416 
+--acc=0100`
+
 ***
 ** Table of Contents
 - Chapter 1. Introduction

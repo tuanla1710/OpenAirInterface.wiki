@@ -70,12 +70,21 @@ Welcome to the demo-open-mobile-network-project wiki!
 `sudo apt-get install pcsc-tools`
 
 - Step 3: Check SIM card reader and insert the USB card reader (with a new SIM card installed, checking the SIM card is in the correct orientation).
+
 `pcsc_scan`
 
+- Step 4: Download SIM card programmer code and dependencies
+sudo apt-get install ca-certificates
+
+`sudo apt-get install python-pip`
+`sudo apt-get install swig`
+`sudo apt-get install python-dev`
+`sudo apt-get install libpcsclite-dev` 
+`sudo apt-get install git`
 
 
 ## V. 5G-Empower
-# Chapter 3. Embeded Learning Algorithm
+# Chapter 3. Embedded Learning Algorithm
 ## 1. Introduction to the algorithm
 ## 2. Communication analysis
 ## 3. UE measurement

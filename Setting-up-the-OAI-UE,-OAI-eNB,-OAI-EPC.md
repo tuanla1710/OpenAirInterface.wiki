@@ -17,6 +17,9 @@
 
 > Link 2: https://colab.research.google.com/notebook?hl=ko#fileId=1KRkvEc52ul75ewyjnh652ApBjR1QVQNQ&scrollTo=Qbl1HHG-sZBh
 
+- Note: 
+    - Using `/cmake_targets/build_oai -I -w USRP` with the auto build to install UHD driver 
+    - Using USB3.0 cable and USB3.0 port to connect USRP-B210 and PC
 
 #### Setting up the UE
 - Location: UE ubuntu machine 

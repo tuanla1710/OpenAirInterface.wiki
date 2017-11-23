@@ -53,7 +53,7 @@ Step 7: Getting data from USIM card provider and HSS system
 --pin-adm=37974416 
 --acc=0100  `
 
-- From HSS database: 
+- From HSS database: (Is only see on the EPC Computer)
 
 > http://127.0.0.1/phpmyadmin/sql.php?server=1&db=oai_db&table=users&pos=0&token=7809352b16ccfb502ea240a153f00326
 

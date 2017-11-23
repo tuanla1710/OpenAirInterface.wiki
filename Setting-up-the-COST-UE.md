@@ -1,4 +1,4 @@
-* This session is written by Dr. Le Anh Tuan (email: latuan@khu.ac.kr)
+* This session is written by Dr. Le Anh Tuan (email: latuan@khu.ac.kr or vn.tuanla.2020@gmail.com)
 
 #### Setting up the Sim card
 

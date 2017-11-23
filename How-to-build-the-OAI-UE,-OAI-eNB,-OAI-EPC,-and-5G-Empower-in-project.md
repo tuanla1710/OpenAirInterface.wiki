@@ -22,10 +22,10 @@ Welcome to the demo-open-mobile-network-project wiki!
    - II. OAI-UE
    - III. OAI-eNB 
    - IV. OAI-EPC
-   - 1. OAI-HSS
-   - 2. OAI-MME
-   - 3. OAI-SPGW
-   - 4. COST-UE
+      - 1. OAI-HSS
+      - 2. OAI-MME
+      - 3. OAI-SPGW
+      - 4. COST-UE
    - V. 5G-Empower
 - Chapter 3. Embeded Learning Algorithm
    1. Introduction to the algorithm
@@ -54,5 +54,5 @@ Welcome to the demo-open-mobile-network-project wiki!
 ## 4. User Association 
 ## 5. Resource Block Allocation
 
-
+1. 
 

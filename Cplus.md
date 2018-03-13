@@ -66,6 +66,15 @@ Bằng việc định nghĩa các thành viên dữ liệu chỉ trong khu vực
 ### 6. Đọc/ghi File trong C++ | fstream trong c++
 Đọc/ghi File trong C++ | fstream trong c++
 
-<void open(const char *ten_file, ios::che_do);>
+void open(const char *ten_file, ios::che_do);
 
+
+Bạn có thể kết hợp hai hoặc nhiều giá trị này bằng việc hoặc chúng cùng với nhau (sử dụng (|). Ví dụ, nếu bạn muốn mở một file trong chế độ ghi và muốn cắt (truncate) nó trong trường hợp nó đã tồn tại, bạn theo cú pháp sau:
+
+ofstream outfile;
+outfile.open("file.dat", ios::out | ios::trunc );
+Theo cách tương tự, bạn có thể mở một file với mục đích đọc và ghi như sau:
+
+fstream  vietjack;
+vietjack.open("file.dat", ios::out | ios::in );
 

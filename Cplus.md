@@ -29,7 +29,7 @@ Ta có 3 lớp Animal, Cat, Dog. Trong đó Cat và Dog kề thừa từ lớp A
 
 Ta thấy 2 đối tượng dog, cat được cấp phát 2 vùng nhớ thuộc 2 lớp 2 khác nhau nhưng khi cùng gọi phương thức Speak() thì đối tượng tham chiếu đến vùng nhớ của lớp nào sẽ được gọi đúng phương thức của lớp đó.
 
-### Trừu tượng hóa dữ liệu (Data abstraction):
+### 3. Trừu tượng hóa dữ liệu (Data abstraction):
 
 Trừu tượng hóa dữ liệu (Data abstraction) liên quan tới việc chỉ cung cấp thông tin cần thiết tới bên ngoài và ẩn chi tiết cơ sở của chúng, ví dụ: để biểu diễn thông tin cần thiết trong chương trình mà không hiển thị chi tiết về chúng.
 

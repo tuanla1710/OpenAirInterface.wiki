@@ -62,3 +62,10 @@ Phần nội vi hay bên trong lớp được bảo vệ tránh khỏi các lỗ
 Triển khai lớp có thể tiến hành qua thời gian để đáp ứng yêu cầu thay đổi hoặc bug các báo cáo mà không yêu cầu thay đổi trong code của người dùng.
 
 Bằng việc định nghĩa các thành viên dữ liệu chỉ trong khu vực private của lớp, tác giả của lớp có thể tự do tạo các thay đổi trong dữ liệu. Nếu trình triển khai thay đổi, thì chỉ mã hóa lớp là cần kiểm tra để biết khía cạnh nào đem lại thay đổi. Nếu dữ liệu là public, thì khi đó bất kỳ hàm nào mà truy cập một cách trực tiếp tới các thành viên dữ liệu của phép biểu diễn cũ có thể bị phá vỡ.
+
+### 6. Đọc/ghi File trong C++ | fstream trong c++
+Đọc/ghi File trong C++ | fstream trong c++
+
+<void open(const char *ten_file, ios::che_do);>
+
+

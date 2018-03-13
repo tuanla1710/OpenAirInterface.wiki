@@ -26,4 +26,5 @@ Tính đa hình chỉ được thể hiện khi đã ghi đè lên phương th�
 Ví dụ minh hoạ:
 
 Ta có 3 lớp Animal, Cat, Dog. Trong đó Cat và Dog kề thừa từ lớp Animal. Trong các lớp đều có phương thức Speak().
-<fsdfsdfsdfsd>
+
+Ta thấy 2 đối tượng dog, cat được cấp phát 2 vùng nhớ thuộc 2 lớp 2 khác nhau nhưng khi cùng gọi phương thức Speak() thì đối tượng tham chiếu đến vùng nhớ của lớp nào sẽ được gọi đúng phương thức của lớp đó.

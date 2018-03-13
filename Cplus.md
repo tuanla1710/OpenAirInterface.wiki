@@ -26,6 +26,4 @@ Tính đa hình chỉ được thể hiện khi đã ghi đè lên phương th�
 Ví dụ minh hoạ:
 
 Ta có 3 lớp Animal, Cat, Dog. Trong đó Cat và Dog kề thừa từ lớp Animal. Trong các lớp đều có phương thức Speak().
-<fsdfsd
-fsdfsd
->
+<fsdfsdfsdfsd>
